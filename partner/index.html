@@ -3,41 +3,40 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- 제안서를 받은 분에게만 주소와 QR로 안내하는 페이지. 홈페이지 메뉴에 링크를 두지 않는다 -->
+    <!-- 안내서를 받은 분에게만 주소와 QR로 안내하는 페이지. 홈페이지 메뉴에 링크를 두지 않는다 -->
     <meta name="robots" content="noindex, nofollow" />
     <meta name="theme-color" content="#F7F6F2" />
     <title>협업 신청 | 주식회사 이예</title>
     <meta name="description" content="주식회사 이예 협업 신청서" />
     <link rel="icon" type="image/png" sizes="32x32" href="../logo/favicon-32.png?v=2" />
     <link rel="apple-touch-icon" href="../logo/favicon-180.png?v=2" />
-    <script type="module" crossorigin src="../assets/index-DmLXAdBq.js"></script>
+    <script type="module" crossorigin src="../assets/index-Di9Laxo2.js"></script>
     <link rel="modulepreload" crossorigin href="../assets/pretendardvariable-dynamic-subset-SWWaJsIH.js">
     <link rel="stylesheet" crossorigin href="../assets/pretendardvariable-dynamic-subset-D4gfaab3.css">
-    <link rel="stylesheet" crossorigin href="../assets/index-B9qsLF5S.css">
+    <link rel="stylesheet" crossorigin href="../assets/index-DKxF6EMR.css">
   </head>
   <body>
     <header><img src="../logo/yey-symbol.png" width="44" height="44" alt="이예" /><span>주식회사 이예</span></header>
     <main>
-      <h1>협업 신청서</h1>
-      <p class="lead">제안서를 검토하신 사업자의 신청을 받습니다. 접수된 내용은 이예가 내부에서 검토하며, 선정된 사업자와 개별 협의 후 계약을 진행합니다.</p>
+      <h1>함께 일할 파트너를<br />찾습니다</h1>
+      <p class="lead">한 분야만 닿아도, 여러 분야에 해당하셔도 괜찮습니다. 관심 분야를 남겨 두시면 맞는 기회가 열렸을 때 먼저 연락드리겠습니다.</p>
       <ol class="flow">
-        <li>제안서 검토</li>
-        <li aria-current="step">협업 신청<small>사업자</small></li>
-        <li>내부 검토·선정<small>이예</small></li>
-        <li>조건 협의·미팅<small>면접</small></li>
-        <li>계약 체결</li>
+        <li>이예 사업 살펴보기</li>
+        <li aria-current="step">내 분야에 편하게 신청</li>
+        <li>내용 검토 후 연락·미팅</li>
+        <li>프로젝트별 협의 및 계약 진행</li>
       </ol>
       <form novalidate>
         <fieldset>
-          <legend>신청 사업자</legend>
-          <label>사업자명 (업체·팀명) <i>필수</i><input name="company" type="text" autocomplete="organization" required maxlength="80" /></label>
+          <legend>신청하시는 분</legend>
+          <label>업체·팀명 (사업자명) <i>필수</i><input name="company" type="text" autocomplete="organization" required maxlength="80" /></label>
           <div class="group" role="radiogroup" aria-labelledby="biz-t">
             <p id="biz-t">사업자 여부 <i>필수</i></p>
             <label><input type="radio" name="biz" value="법인사업자" required />법인사업자</label>
             <label><input type="radio" name="biz" value="개인사업자" />개인사업자</label>
-            <label><input type="radio" name="biz" value="사업자등록 전" />사업자등록 전</label>
+            <label><input type="radio" name="biz" value="프리랜서·등록 전" />프리랜서·등록 전</label>
           </div>
-          <label id="regno">사업자등록번호 <i>필수</i><input name="regno" type="text" inputmode="numeric" autocomplete="off" placeholder="000-00-00000" maxlength="12" /></label>
+          <label id="regno">사업자등록번호 <i>선택</i><input name="regno" type="text" inputmode="numeric" autocomplete="off" placeholder="000-00-00000" maxlength="12" /></label>
           <label>담당자명 <i>필수</i><input name="person" type="text" autocomplete="name" required maxlength="40" /></label>
           <label>연락처 <i>필수</i><input name="phone" type="tel" autocomplete="tel" required maxlength="20" /></label>
           <label>이메일 <i>필수</i><input name="email" type="email" autocomplete="email" required maxlength="100" /></label>
@@ -45,22 +44,23 @@
         <fieldset>
           <legend>협업 내용</legend>
           <div class="group" role="group" aria-labelledby="field-t">
-            <p id="field-t">관심 협업 분야 <i>필수, 여러 개 선택 가능</i></p>
-            <label><input type="checkbox" name="field" value="기획" />기획</label>
-            <label><input type="checkbox" name="field" value="콘텐츠" />콘텐츠</label>
-            <label><input type="checkbox" name="field" value="행사·전시" />행사·전시</label>
-            <label><input type="checkbox" name="field" value="지원사업" />지원사업</label>
-            <label><input type="checkbox" name="field" value="기타" />기타</label>
+            <p id="field-t">협업 가능 분야 <i>필수, 여러 개 선택 가능</i></p>
+            <label><input type="checkbox" name="field" value="공연·축제·전시" />공연·축제·전시</label>
+            <label><input type="checkbox" name="field" value="콘텐츠·영상·브랜딩" />콘텐츠·영상·브랜딩</label>
+            <label><input type="checkbox" name="field" value="심사·행사 운영" />심사·행사 운영</label>
+            <label><input type="checkbox" name="field" value="국악 데이터·AI" />국악 데이터·AI</label>
+            <label><input type="checkbox" name="field" value="지원사업·행정" />지원사업·행정</label>
+            <label><input type="checkbox" name="field" value="가벼운 연결·기타" />가벼운 연결·기타</label>
           </div>
           <label>포트폴리오·소개서 링크<input name="link" type="text" inputmode="url" autocomplete="off" placeholder="https://" maxlength="500" /></label>
           <label>희망 일정<input name="when" type="text" autocomplete="off" maxlength="100" /></label>
-          <label>간단한 제안 내용 <i>필수</i><textarea name="memo" rows="5" required maxlength="2000"></textarea></label>
+          <label>하시는 일과 해 보고 싶은 협업 <i>필수</i><textarea name="memo" rows="5" required maxlength="2000"></textarea></label>
         </fieldset>
         <section class="privacy">
           <h2>개인정보 수집·이용 안내</h2>
           <dl>
             <dt>수집 항목</dt><dd>담당자명, 연락처, 이메일, 사업자 정보, 신청서에 적은 내용</dd>
-            <dt>이용 목적</dt><dd>협업 신청 검토, 선정 결과 안내, 조건 협의</dd>
+            <dt>이용 목적</dt><dd>협업 신청 검토, 연락과 미팅, 프로젝트 협의</dd>
             <dt>보유 기간</dt><dd>접수일로부터 6개월 후 파기. 계약을 맺은 경우 계약과 관계 법령에서 정한 기간</dd>
             <dt>처리 위탁</dt><dd>신청서 전송과 보관에 Formspree(미국)를 이용합니다.</dd>
           </dl>
@@ -71,11 +71,11 @@
         <input class="trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <p class="note" role="status"></p>
         <button type="submit">협업 신청하기</button>
-        <p class="fine">세부 조건은 협업 신청 접수 후 협의 및 미팅(면접)을 통해 최종 확정합니다. 신청이 선정이나 계약을 뜻하지는 않습니다.</p>
+        <p class="fine">남겨 주신 내용을 살펴본 뒤 연락드리고, 프로젝트마다 편하게 협의해 진행하겠습니다.</p>
       </form>
       <section class="done" tabindex="-1" hidden>
         <h2>협업 신청이 접수되었습니다</h2>
-        <p>내부 검토 후 적어 주신 연락처로 결과를 안내해 드리겠습니다. 선정된 사업자와 개별 협의 후 계약을 진행합니다.</p>
+        <p>남겨 주셔서 고맙습니다. 내용을 살펴본 뒤 맞는 기회가 열리면 적어 주신 연락처로 먼저 연락드리겠습니다.</p>
       </section>
     </main>
     <footer>주식회사 이예 (YEY Co., Ltd.) · <a href="mailto:yeykorea01@gmail.com">yeykorea01@gmail.com</a></footer>
